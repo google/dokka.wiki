@@ -1,3 +1,5 @@
+# *** These notes are deprecated as of July 2019 and are only kept here for posterity ***
+
 Here are some notes on this fork of Dokka.
 
 # Version code
